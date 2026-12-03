@@ -1,14 +1,29 @@
-# Archivos sensibles
+# Archivos sensibles y legales (NUNCA subir a GitHub)
 *.pdf
+*.zip
 *.docx
 *.xlsx
+*W9*
+*W-9*
+*w9*
+*w-9*
+*CSLB*
+*cslb*
+*LIEN*
+*lien*
+*EIN*
+*backup_codes*
 
-# Información personal
+# Informacion personal
 *SSN*
 *birthday*
 *_DOB.*
 
-# Archivos temporales
+# Archivos temporales y legacy
+temp_*
+test.json
+fix_*.py
+_archive_legacy/
 *.tmp
 *.log
 .DS_Store
@@ -24,7 +39,7 @@ env/
 __pycache__/
 *.pyc
 
-# API Keys y configuración sensible (NUNCA subir a GitHub)
+# API Keys y configuracion sensible (NUNCA subir a GitHub)
 docs/proposals/jose-loader.js
 **/jose-loader.js
 **/*-loader.js
